@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/mecakmak/sade-tv-nature/releases/latest"><img src="https://img.shields.io/github/v/release/mecakmak/sade-tv-nature?style=flat-square&color=0a8ea6&label=s%C3%BCr%C3%BCm" alt="sürüm"></a>
   <img src="https://img.shields.io/badge/Android%20TV-6.0%2B-3ddc84?style=flat-square" alt="Android TV 6.0+">
-  <img src="https://img.shields.io/badge/boyut-533%20KB-7a3cf0?style=flat-square" alt="boyut: 533 KB">
+  <img src="https://img.shields.io/badge/boyut-537%20KB-7a3cf0?style=flat-square" alt="boyut: 537 KB">
   <img src="https://img.shields.io/badge/dil-6-25c5ff?style=flat-square" alt="dil: 6">
 </p>
 
@@ -23,7 +23,7 @@ Uygun fiyatlı birçok televizyonda yaklaşık 1 GB bellek var ve reklam ve öne
 | | |
 |---|---|
 | ⚡ **Hızlı** | 1 GB RAM'li televizyonda kumandaya yaklaşık 36 ms'de tepki verir |
-| 🪶 **Küçücük** | 533 KB, sade Java, kütüphane ve arka plan servisi yok |
+| 🪶 **Küçücük** | 537 KB, sade Java, kütüphane ve arka plan servisi yok |
 | 🏔️ **Güzel** | Yedi temada ücretsiz manzara fotoğrafları, istersen her gün yenisi |
 | 🗂️ **Sana göre** | Favoriler, kendi sıralaman, gizli uygulamalar, uygulama kaldırma |
 | 🌍 **Altı dil** | Televizyonun dilini kullanır, istersen kendin seçersin |
@@ -58,7 +58,7 @@ Onvo 42OV6000F üzerinde ölçüldü: Android 13, 1 GB RAM.
 | Sayfa açma | **62 ms** |
 | Sıfırdan açılışta her şeyin çizilmesi | **0,9 sn** |
 | Başka uygulamalardan dönünce bellek kullanımı | **yaklaşık 26 MB** |
-| İndirme boyutu (1.8.1) | **533 KB** |
+| İndirme boyutu (1.8.2) | **537 KB** |
 
 <sub>\* 1.6.0 sürümüyle az sayıda ölçümün ortancasıdır. Görüntünün panele ulaşma süresi dahil değildir. Diğer televizyonlarda sonuç değişir.</sub>
 
@@ -69,7 +69,7 @@ Nasıl hızlı kalıyor: bütün ekranı tek bir özel görünüm çizer, belle�
 | Cihaz | Durum |
 |---|---|
 | Onvo 42OV6000F (Android 13) | 1.6.0 sürümüyle denendi |
-| Android TV 13 emülatörü | 1.8.1 sürümüyle denendi |
+| Android TV 13 emülatörü | 1.8.2 sürümüyle denendi |
 | Android 6 veya üstü, **Android TV** ya da **Google TV** kullanan diğer televizyon ve kutular | Çalışması beklenir, tek tek denenmedi |
 | Amazon Fire TV | Denenmedi, Fire TV ana ekranın değiştirilmesini kısıtlar |
 | Samsung (Tizen), LG (webOS), VIDAA, Roku | Desteklenmez, bunlar Android değildir |

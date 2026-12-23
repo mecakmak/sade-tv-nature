@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/mecakmak/sade-tv-nature/releases/latest"><img src="https://img.shields.io/github/v/release/mecakmak/sade-tv-nature?style=flat-square&color=0a8ea6&label=release" alt="release"></a>
   <img src="https://img.shields.io/badge/Android%20TV-6.0%2B-3ddc84?style=flat-square" alt="Android TV 6.0+">
-  <img src="https://img.shields.io/badge/size-533%20KB-7a3cf0?style=flat-square" alt="size: 533 KB">
+  <img src="https://img.shields.io/badge/size-537%20KB-7a3cf0?style=flat-square" alt="size: 537 KB">
   <img src="https://img.shields.io/badge/languages-6-25c5ff?style=flat-square" alt="languages: 6">
 </p>
 
@@ -23,7 +23,7 @@ Many affordable TVs have about 1 GB of memory, and a home screen full of ads and
 | | |
 |---|---|
 | ⚡ **Fast** | Reacts to the remote in about 36 ms on a TV with 1 GB of RAM |
-| 🪶 **Tiny** | 533 KB, plain Java, no libraries and no background service |
+| 🪶 **Tiny** | 537 KB, plain Java, no libraries and no background service |
 | 🏔️ **Beautiful** | Free landscape photos in seven themes, or a new one every day |
 | 🗂️ **Yours** | Favorites, your own order, hidden apps, uninstalling |
 | 🌍 **Six languages** | Follows the language of your TV, or choose one yourself |
@@ -58,7 +58,7 @@ Measured on an Onvo 42OV6000F: Android 13, 1 GB of RAM.
 | Opening a page | **62 ms** |
 | Cold start until everything is drawn | **0.9 s** |
 | Memory in use after returning from other apps | **about 26 MB** |
-| Download size (1.8.1) | **533 KB** |
+| Download size (1.8.2) | **537 KB** |
 
 <sub>\* Medians of a small number of runs with version 1.6.0. The time until the panel shows the frame is not included. Other TVs will differ.</sub>
 
@@ -69,7 +69,7 @@ How it stays fast: one custom view draws the whole screen, on TVs with little me
 | Device | Status |
 |---|---|
 | Onvo 42OV6000F (Android 13) | Tested with version 1.6.0 |
-| Android TV 13 emulator | Tested with version 1.8.1 |
+| Android TV 13 emulator | Tested with version 1.8.2 |
 | Other TVs and boxes with **Android TV** or **Google TV**, Android 6 or later | Should work, not tested one by one |
 | Amazon Fire TV | Not tested; Fire TV restricts replacing its home screen |
 | Samsung (Tizen), LG (webOS), VIDAA, Roku | Not supported, these are not Android |
